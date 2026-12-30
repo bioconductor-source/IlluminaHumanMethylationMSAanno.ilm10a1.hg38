@@ -1,0 +1,8 @@
+{
+  "filename": "IlluminaHumanMethylationMSAanno.ilm10a1.hg38_0.1.0.tar.gz",
+  "maintainer": "James W. MacDonald <jmacdon@uw.edu>",
+  "package": "IlluminaHumanMethylationMSAanno.ilm10a1.hg38",
+  "source_ver": "src/contrib/IlluminaHumanMethylationMSAanno.ilm10a1.hg38_0.1.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/IlluminaHumanMethylationMSAanno.ilm10a1.hg38_0.1.0.tar.gz",
+  "version": "0.1.0"
+}
